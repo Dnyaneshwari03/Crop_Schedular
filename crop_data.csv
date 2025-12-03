@@ -1,0 +1,126 @@
+crop,soil,season,irrigation,growth_days,irrigation_gap_days,fertilizer_times
+Wheat,Loamy,Rabi,Drip,120,7,3
+Wheat,Clayey,Rabi,Flood,130,6,3
+Wheat,Sandy,Rabi,Sprinkler,110,6,2
+Wheat,Loamy,Rabi,Drip,125,7,3
+Wheat,Black soil,Rabi,Sprinkler,128,6,3
+
+Rice,Clayey,Kharif,Flood,140,5,4
+Rice,Sandy,Kharif,Drip,130,6,4
+Rice,Loamy,Kharif,Flood,145,5,4
+Rice,Clayey,Kharif,Drip,135,6,3
+Rice,Black soil,Kharif,Flood,150,5,4
+
+Maize,Sandy,Kharif,Drip,110,7,2
+Maize,Loamy,Kharif,Sprinkler,115,6,2
+Maize,Clayey,Rabi,Drip,120,7,3
+Maize,Black soil,Kharif,Drip,108,6,2
+Maize,Loamy,Kharif,Sprinkler,112,7,2
+
+Sugarcane,Loamy,Annual,Drip,300,10,6
+Sugarcane,Clayey,Annual,Flood,330,12,7
+Sugarcane,Black soil,Annual,Drip,320,11,6
+Sugarcane,Sandy,Annual,Drip,310,10,6
+Sugarcane,Loamy,Annual,Flood,340,12,7
+
+Jowar,Sandy,Kharif,Drip,100,8,2
+Jowar,Loamy,Rabi,Drip,110,7,2
+Jowar,Black soil,Kharif,Sprinkler,105,8,2
+Jowar,Clayey,Kharif,Drip,102,7,2
+Jowar,Sandy,Rabi,Sprinkler,108,7,2
+
+Bajra,Sandy,Kharif,Drip,95,8,2
+Bajra,Loamy,Kharif,Sprinkler,100,7,2
+Bajra,Black soil,Rabi,Sprinkler,98,8,2
+Bajra,Clayey,Kharif,Drip,102,7,3
+Bajra,Sandy,Kharif,Sprinkler,97,7,2
+
+Tur (Arhar),Black soil,Kharif,Drip,180,12,3
+Tur (Arhar),Loamy,Kharif,Drip,170,10,3
+Tur (Arhar),Clayey,Kharif,Sprinkler,175,11,3
+Tur (Arhar),Sandy,Kharif,Sprinkler,165,10,2
+Tur (Arhar),Black soil,Rabi,Drip,185,12,3
+
+Moong,Sandy,Kharif,Sprinkler,70,6,2
+Moong,Loamy,Rabi,Sprinkler,75,7,2
+Moong,Black soil,Kharif,Drip,73,6,2
+Moong,Clayey,Kharif,Sprinkler,78,7,3
+Moong,Loamy,Kharif,Drip,72,6,2
+
+Urad,Black soil,Kharif,Drip,90,7,2
+Urad,Loamy,Kharif,Sprinkler,85,6,2
+Urad,Clayey,Kharif,Sprinkler,92,7,2
+Urad,Sandy,Kharif,Sprinkler,88,6,2
+Urad,Loamy,Rabi,Drip,95,7,2
+
+Soybean,Black soil,Kharif,Drip,130,8,3
+Soybean,Loamy,Kharif,Sprinkler,125,7,3
+Soybean,Sandy,Kharif,Sprinkler,118,7,2
+Soybean,Clayey,Kharif,Drip,135,8,3
+Soybean,Black soil,Kharif,Sprinkler,128,7,3
+
+Cotton,Black soil,Kharif,Drip,160,10,4
+Cotton,Clayey,Kharif,Drip,170,9,4
+Cotton,Loamy,Kharif,Sprinkler,155,10,3
+Cotton,Sandy,Kharif,Drip,150,9,3
+Cotton,Black soil,Rabi,Drip,165,10,4
+
+Groundnut,Sandy,Kharif,Sprinkler,120,6,3
+Groundnut,Loamy,Rabi,Sprinkler,130,7,3
+Groundnut,Black soil,Kharif,Drip,118,6,2
+Groundnut,Clayey,Kharif,Sprinkler,125,7,3
+Groundnut,Sandy,Rabi,Drip,122,6,3
+
+Sunflower,Sandy,Kharif,Drip,95,6,2
+Sunflower,Loamy,Rabi,Sprinkler,100,7,2
+Sunflower,Black soil,Kharif,Drip,92,6,2
+Sunflower,Clayey,Kharif,Drip,98,6,3
+Sunflower,Loamy,Kharif,Sprinkler,96,6,2
+
+Onion,Loamy,Rabi,Drip,130,5,4
+Onion,Black soil,Rabi,Drip,135,6,4
+Onion,Sandy,Kharif,Sprinkler,128,5,4
+Onion,Clayey,Rabi,Drip,132,5,4
+Onion,Loamy,Kharif,Sprinkler,125,5,4
+
+Tomato,Loamy,Rabi,Drip,100,4,5
+Tomato,Sandy,Kharif,Drip,95,3,5
+Tomato,Clayey,Rabi,Sprinkler,105,4,5
+Tomato,Black soil,Kharif,Drip,98,3,4
+Tomato,Loamy,Kharif,Drip,102,4,5
+
+Potato,Loamy,Rabi,Sprinkler,90,4,3
+Potato,Clayey,Rabi,Sprinkler,100,5,3
+Potato,Sandy,Rabi,Drip,88,4,3
+Potato,Black soil,Rabi,Drip,95,5,3
+Potato,Loamy,Kharif,Drip,92,4,3
+
+Grapes,Loamy,Annual,Drip,365,10,8
+Grapes,Sandy,Annual,Drip,350,9,8
+Grapes,Black soil,Annual,Drip,370,11,9
+Grapes,Clayey,Annual,Drip,360,10,8
+Grapes,Loamy,Annual,Sprinkler,355,9,7
+
+Banana,Clayey,Annual,Drip,330,8,6
+Banana,Loamy,Annual,Drip,300,7,6
+Banana,Black soil,Annual,Drip,340,9,6
+Banana,Sandy,Annual,Drip,310,7,5
+Banana,Loamy,Annual,Flood,335,8,7
+
+Pomegranate,Sandy,Annual,Drip,365,12,5
+Pomegranate,Loamy,Annual,Drip,350,10,6
+Pomegranate,Black soil,Annual,Drip,360,12,6
+Pomegranate,Clayey,Annual,Drip,345,11,5
+Pomegranate,Loamy,Annual,Sprinkler,355,10,5
+
+Mango,Clayey,Annual,Drip,365,15,4
+Mango,Loamy,Annual,Drip,365,14,4
+Mango,Black soil,Annual,Drip,360,15,4
+Mango,Sandy,Annual,Drip,350,14,3
+Mango,Loamy,Annual,Flood,370,15,4
+
+Chickpea (Chana),Black soil,Rabi,Drip,120,8,2
+Chickpea (Chana),Loamy,Rabi,Sprinkler,110,7,2
+Chickpea (Chana),Clayey,Rabi,Drip,118,8,2
+Chickpea (Chana),Sandy,Rabi,Sprinkler,115,7,2
+Chickpea (Chana),Loamy,Rabi,Drip,113,8,2
